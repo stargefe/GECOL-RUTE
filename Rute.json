@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "name": "ARUNIKA CLIP",
+      "url": "https://raw.githubusercontent.com/stargefe/GECOL-RUTE/main/ARUNIKA_CLIP.json"
+    }
+  ]
+}
